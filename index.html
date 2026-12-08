@@ -1,0 +1,945 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yuri's game development portfolio">
+    <title>YURI — Game Creator & Vibe Coder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="particles"></canvas>
+    <div id="progress"></div>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                YURI<span>.</span>
+                <small>DEV</small>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Games</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Change theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <button id="menu-toggle" aria-label="Open menu"
+                    aria-controls="nav-links" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+
+        <section id="home" class="hero container">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="online-dot"></span>
+                    THE NEXT GENERATION OF CREATORS
+                </div>
+
+                <p class="intro">Hey there! I'm</p>
+
+                <h1>YURI<span>.</span></h1>
+
+                <h2 class="gradient-text">
+                    <span id="typing">Game Developer</span>
+                    <span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    I'm a 12-year-old Vibe Coder, video game creator
+                    and esports player. I turn my imagination into
+                    interactive games using code and artificial intelligence.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn primary">
+                        <i class="fa-solid fa-gamepad"></i>
+                        Explore my games
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="btn secondary">
+                        About me
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>04</strong>
+                        <span>Games created</span>
+                    </div>
+
+                    <div>
+                        <strong>04</strong>
+                        <span>AI tools</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+                        <span>Game genres</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="scene">
+                    <div class="cube">
+
+                        <div class="face front">
+                            <i class="fa-solid fa-gamepad"></i>
+                        </div>
+
+                        <div class="face back">AI</div>
+                        <div class="face right">JS</div>
+                        <div class="face left">3D</div>
+                        <div class="face top">&lt;/&gt;</div>
+                        <div class="face bottom">YURI</div>
+
+                    </div>
+                </div>
+
+                <div class="floating floating-one">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <div class="floating floating-two">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <div class="floating floating-three">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div class="floating floating-four">
+                    <i class="fa-brands fa-js"></i>
+                </div>
+
+                <div class="visual-caption">
+                    PLAY. CODE. CREATE. REPEAT.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT ME -->
+
+        <section id="about" class="section container reveal">
+
+            <div class="section-heading">
+                <span>01 — PLAYER PROFILE</span>
+                <h2>About <em>me.</em></h2>
+                <p>Meet the creator behind the games.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="profile-card card">
+
+                    <div class="avatar">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+
+                    <h3>Yuri</h3>
+                    <p>Vibe Coder & Esports Player</p>
+
+                    <div class="profile-level">
+                        <i class="fa-solid fa-bolt"></i>
+                        LEVEL 12 — CREATOR
+                    </div>
+
+                    <div class="profile-details">
+                        <div>
+                            <span>Age</span>
+                            <strong>12 years old</strong>
+                        </div>
+
+                        <div>
+                            <span>Games created</span>
+                            <strong>4 games</strong>
+                        </div>
+
+                        <div>
+                            <span>Favorite activity</span>
+                            <strong>Gaming & Coding</strong>
+                        </div>
+
+                        <div>
+                            <span>Specialization</span>
+                            <strong>Vibe Coding</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="about-content">
+
+                    <h3>I don't just play games.<br>
+                        <span class="gradient-text">I create them.</span>
+                    </h3>
+
+                    <p>
+                        Hi! My name is Yuri. I'm 12 years old,
+                        and I'm passionate about coding, video games,
+                        esports and artificial intelligence.
+                    </p>
+
+                    <p>
+                        I love creating my own games, designing virtual
+                        worlds and experimenting with different gameplay
+                        ideas. So far, I have created four games:
+                        two zombie games, one robot game and an
+                        elemental role-playing game.
+                    </p>
+
+                    <p>
+                        As a Vibe Coder, I use AI tools like ChatGPT,
+                        Gemini, Grok and Claude to develop ideas,
+                        write code, solve problems and improve my projects.
+                    </p>
+
+                    <p>
+                        When I'm not coding, I enjoy playing video games
+                        and competing in esports. My goal is to keep
+                        learning and create even bigger and better games.
+                    </p>
+
+                    <div class="interests">
+                        <span><i class="fa-solid fa-gamepad"></i> Gaming</span>
+                        <span><i class="fa-solid fa-code"></i> Coding</span>
+                        <span><i class="fa-solid fa-trophy"></i> Esports</span>
+                        <span><i class="fa-solid fa-robot"></i> AI</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+
+        <section id="skills" class="section container reveal">
+
+            <div class="section-heading">
+                <span>02 — SKILL TREE</span>
+                <h2>My <em>skills.</em></h2>
+                <p>Technologies and abilities I'm developing.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card card">
+                    <div class="skill-icon yellow">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Game logic, interactive features and browser games.</p>
+                    <span class="tag">Programming</span>
+                </article>
+
+                <article class="skill-card card">
+                    <div class="skill-icon orange">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                    <p>Building websites and browser game interfaces.</p>
+                    <span class="tag">Web development</span>
+                </article>
+
+                <article class="skill-card card">
+                    <div class="skill-icon cyan">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                    <p>Creative designs, animations and visual effects.</p>
+                    <span class="tag">Design</span>
+                </article>
+
+                <article class="skill-card card">
+                    <div class="skill-icon purple">
+                        <i class="fa-solid fa-cube"></i>
+                    </div>
+                    <h3>Game Development</h3>
+                    <p>Creating interactive games and exploring 3D worlds.</p>
+                    <span class="tag">Game creation</span>
+                </article>
+
+                <article class="skill-card card">
+                    <div class="skill-icon green">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Vibe Coding</h3>
+                    <p>Turning creative ideas into working projects with AI.</p>
+                    <span class="tag">AI development</span>
+                </article>
+
+                <article class="skill-card card">
+                    <div class="skill-icon pink">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3>Esports</h3>
+                    <p>Competitive gaming, strategy and quick decision-making.</p>
+                    <span class="tag">Competitive gaming</span>
+                </article>
+
+            </div>
+
+            <!-- AI TOOLS -->
+
+            <div class="ai-section">
+
+                <h3>My AI toolkit</h3>
+                <p>The AI assistants I use to bring my ideas to life.</p>
+
+                <div class="ai-grid">
+
+                    <a href="https://chatgpt.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="ai-card card">
+
+                        <div class="ai-logo chatgpt">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+
+                        <h4>ChatGPT</h4>
+                        <span>OpenAI</span>
+                        <p>Coding and problem-solving</p>
+
+                    </a>
+
+                    <a href="https://gemini.google.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="ai-card card">
+
+                        <div class="ai-logo gemini">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+
+                        <h4>Gemini</h4>
+                        <span>Google</span>
+                        <p>Creative ideas and development</p>
+
+                    </a>
+
+                    <a href="https://grok.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="ai-card card">
+
+                        <div class="ai-logo grok">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+
+                        <h4>Grok</h4>
+                        <span>xAI</span>
+                        <p>Experiments and new ideas</p>
+
+                    </a>
+
+                    <a href="https://claude.ai/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="ai-card card">
+
+                        <div class="ai-logo claude">
+                            <i class="fa-solid fa-asterisk"></i>
+                        </div>
+
+                        <h4>Claude</h4>
+                        <span>Anthropic</span>
+                        <p>Code improvements and debugging</p>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GAME PROJECTS -->
+
+        <section id="projects" class="section container reveal">
+
+            <div class="section-heading">
+                <span>03 — GAME LIBRARY</span>
+                <h2>My <em>games.</em></h2>
+                <p>Four games. Different worlds. Endless creativity.</p>
+            </div>
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    All games
+                </button>
+
+                <button class="filter" data-filter="zombie">
+                    Zombies
+                </button>
+
+                <button class="filter" data-filter="robot">
+                    Robots
+                </button>
+
+                <button class="filter" data-filter="rpg">
+                    RPG
+                </button>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- GAME 1 -->
+
+                <article class="project-card card" data-category="zombie">
+
+                    <div class="game-cover zombie-cover">
+
+                        <div class="cover-grid"></div>
+
+                        <span class="game-number">GAME / 001</span>
+
+                        <i class="fa-solid fa-skull game-symbol"></i>
+
+                        <div class="cover-title">ZOMBIE<br>OUTBREAK</div>
+
+                        <span class="cover-label">ZOMBIE GAME</span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="tag green">Zombies</span>
+
+                        <h3>Zombie Outbreak</h3>
+
+                        <p>
+                            Enter a world of zombies and experience
+                            my first zombie-themed game.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Game Development</span>
+                            <span>Vibe Coding</span>
+                        </div>
+
+                        <button class="btn primary project-button"
+                                data-game="0">
+                            View game
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- GAME 2 -->
+
+                <article class="project-card card" data-category="zombie">
+
+                    <div class="game-cover zombie-two-cover">
+
+                        <div class="cover-grid"></div>
+
+                        <span class="game-number">GAME / 002</span>
+
+                        <i class="fa-solid fa-biohazard game-symbol"></i>
+
+                        <div class="cover-title">ZOMBIE<br>APOCALYPSE</div>
+
+                        <span class="cover-label">ZOMBIE GAME</span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="tag orange">Zombies</span>
+
+                        <h3>Zombie Apocalypse</h3>
+
+                        <p>
+                            My second zombie game, exploring
+                            another adventure in a zombie world.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Game Development</span>
+                            <span>Vibe Coding</span>
+                        </div>
+
+                        <button class="btn primary project-button"
+                                data-game="1">
+                            View game
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- GAME 3 -->
+
+                <article class="project-card card" data-category="robot">
+
+                    <div class="game-cover robot-cover">
+
+                        <div class="cover-grid"></div>
+
+                        <span class="game-number">GAME / 003</span>
+
+                        <i class="fa-solid fa-robot game-symbol"></i>
+
+                        <div class="cover-title">ROBOT<br>REVOLUTION</div>
+
+                        <span class="cover-label">ROBOT GAME</span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="tag cyan">Robots</span>
+
+                        <h3>Robot Revolution</h3>
+
+                        <p>
+                            A futuristic game inspired by robots,
+                            technology and science fiction.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>Game Development</span>
+                            <span>Vibe Coding</span>
+                        </div>
+
+                        <button class="btn primary project-button"
+                                data-game="2">
+                            View game
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- GAME 4 -->
+
+                <article class="project-card card" data-category="rpg">
+
+                    <div class="game-cover rpg-cover">
+
+                        <div class="cover-grid"></div>
+
+                        <span class="game-number">GAME / 004</span>
+
+                        <div class="elements">
+                            <i class="fa-solid fa-fire"></i>
+                            <i class="fa-solid fa-droplet"></i>
+                            <i class="fa-solid fa-leaf"></i>
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+
+                        <div class="cover-title">ELEMENTAL<br>RPG</div>
+
+                        <span class="cover-label">FANTASY ADVENTURE</span>
+
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="tag purple">RPG</span>
+
+                        <h3>Elemental RPG</h3>
+
+                        <p>
+                            A fantasy role-playing game inspired
+                            by elemental powers and magical worlds.
+                        </p>
+
+                        <div class="tech-stack">
+                            <span>RPG</span>
+                            <span>Vibe Coding</span>
+                        </div>
+
+                        <button class="btn primary project-button"
+                                data-game="3">
+                            View game
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="coming-soon card">
+
+                <i class="fa-solid fa-circle-plus"></i>
+
+                <div>
+                    <h3>The next adventure is coming...</h3>
+                    <p>More games and creative projects in the future.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience" class="section container reveal">
+
+            <div class="section-heading">
+                <span>04 — MY JOURNEY</span>
+                <h2>My <em>experience.</em></h2>
+                <p>Every project is another level unlocked.</p>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item card">
+
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <span class="tag">Personal projects</span>
+
+                    <h3>Independent Vibe Coder</h3>
+
+                    <p>
+                        Creating games and experimenting with modern
+                        AI-assisted programming tools. Learning how
+                        to turn ideas into interactive experiences.
+                    </p>
+
+                </article>
+
+                <article class="timeline-item card">
+
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+
+                    <span class="tag">4 completed game projects</span>
+
+                    <h3>Game Creator</h3>
+
+                    <p>
+                        Created two zombie games, a robot game
+                        and an elemental RPG. Exploring different
+                        game genres and creative development ideas.
+                    </p>
+
+                </article>
+
+                <article class="timeline-item card">
+
+                    <div class="timeline-icon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+
+                    <span class="tag">Competitive gaming</span>
+
+                    <h3>Esports Player</h3>
+
+                    <p>
+                        Playing competitive video games, developing
+                        gaming strategies and learning from every match.
+                        Gaming also inspires my own game projects.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section id="education" class="section container reveal">
+
+            <div class="section-heading">
+                <span>05 — LEVELING UP</span>
+                <h2>My <em>education.</em></h2>
+                <p>Always learning. Always improving.</p>
+            </div>
+
+            <div class="education-grid">
+
+                <article class="card education-card">
+
+                    <div class="skill-icon purple">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <h3>School Education</h3>
+
+                    <p>
+                        Developing my knowledge and discovering
+                        new interests in science and technology.
+                    </p>
+
+                    <span class="tag">Student</span>
+
+                </article>
+
+                <article class="card education-card">
+
+                    <div class="skill-icon cyan">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <h3>Independent Learning</h3>
+
+                    <p>
+                        Learning programming and game development
+                        through personal projects and experimentation.
+                    </p>
+
+                    <span class="tag">Self-learning</span>
+
+                </article>
+
+                <article class="card education-card">
+
+                    <div class="skill-icon green">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <h3>Artificial Intelligence</h3>
+
+                    <p>
+                        Exploring AI tools, prompt engineering
+                        and AI-assisted software development.
+                    </p>
+
+                    <span class="tag">Learning in progress</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="section container reveal">
+
+            <div class="section-heading">
+                <span>06 — CONNECT</span>
+                <h2>Let's <em>connect.</em></h2>
+                <p>Games, coding and creative ideas.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-content">
+
+                    <h3>Have a cool<br>
+                        <span class="gradient-text">game idea?</span>
+                    </h3>
+
+                    <p>
+                        Check out my projects and follow my journey
+                        as a game creator.
+                    </p>
+
+                    <a class="social-link card"
+                       data-social="github" href="#contact">
+
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <strong>GitHub</strong>
+                            <small>My coding projects</small>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <a class="social-link card"
+                       data-social="youtube" href="#contact">
+
+                        <i class="fa-brands fa-youtube"></i>
+                        <div>
+                            <strong>YouTube</strong>
+                            <small>Gaming and development</small>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <a class="social-link card"
+                       data-social="telegram" href="#contact">
+
+                        <i class="fa-brands fa-telegram"></i>
+                        <div>
+                            <strong>Telegram</strong>
+                            <small>Project updates</small>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <a class="social-link card"
+                       data-social="email" href="#contact">
+
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <small>Project inquiries</small>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                </div>
+
+                <form id="contact-form" class="contact-form card">
+
+                    <h3>Send a message</h3>
+
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text"
+                           placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email"
+                           placeholder="Your email address" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"
+                              rows="6" placeholder="Your message..."
+                              required></textarea>
+
+                    <button type="submit" class="btn primary">
+                        Send message
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                    <p id="form-status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">
+                    YURI<span>.</span>
+                    <small>DEV</small>
+                </a>
+
+                <p>Powered by imagination, code and AI.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Games</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Yuri.
+            All rights reserved.
+        </div>
+
+    </footer>
+
+    <!-- PROJECT DETAILS MODAL -->
+
+    <dialog id="game-modal">
+
+        <div class="modal-content">
+
+            <button id="close-modal" aria-label="Close project">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon" id="modal-icon"></div>
+
+            <span class="tag" id="modal-category"></span>
+
+            <h2 id="modal-title"></h2>
+
+            <p id="modal-description"></p>
+
+            <h3>Project information</h3>
+
+            <div class="modal-tech" id="modal-tech"></div>
+
+            <a id="play-game" class="btn primary"
+               target="_blank" rel="noopener noreferrer">
+
+                <i class="fa-solid fa-play"></i>
+                Play game
+
+            </a>
+
+            <p id="game-status"></p>
+
+        </div>
+
+    </dialog>
+
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
